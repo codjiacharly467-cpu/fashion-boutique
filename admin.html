@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — ATELIER SOLÈNE</title>
+  <meta name="description" content="Atelier Solène Administration Portal for managing catalog inventory, orders, customers, analytics, and promotional codes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <div id="admin-root"></div>
+
+  <!-- Product Add/Edit Modal -->
+  <div class="admin-backdrop" id="admin-backdrop"></div>
+  <div class="admin-modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="product-modal-title">
+    <div class="admin-modal-header">
+      <h2 id="product-modal-title">Add Product</h2>
+      <button type="button" class="icon-close" id="close-product-modal" aria-label="Close modal">✕</button>
+    </div>
+    <form id="product-form" class="admin-form-grid">
+      <input type="hidden" id="pf-is-edit" value="0" />
+      <div class="field">
+        <label for="pf-id">Product ID / SKU *</label>
+        <input id="pf-id" required placeholder="AS-W07" />
+      </div>
+      <div class="field">
+        <label for="pf-category">Category *</label>
+        <select id="pf-category" required>
+          <option value="Women">Women</option>
+          <option value="Men">Men</option>
+          <option value="Children">Children</option>
+          <option value="Accessories">Accessories</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label for="pf-title">Product Name *</label>
+        <input id="pf-title" required placeholder="Cashmere Ribbed Cardigan" />
+      </div>
+      <div class="field">
+        <label for="pf-subcategory">Subcategory</label>
+        <input id="pf-subcategory" placeholder="Knitwear, Dresses, Shoes..." />
+      </div>
+      <div class="field">
+        <label for="pf-badge">Badge (optional)</label>
+        <input id="pf-badge" placeholder="New Arrival, Best Seller..." />
+      </div>
+      <div class="field">
+        <label for="pf-price">Price (USD) *</label>
+        <input id="pf-price" type="number" min="1" step="0.01" required />
+      </div>
+      <div class="field">
+        <label for="pf-compare">Original / Compare Price ($)</label>
+        <input id="pf-compare" type="number" min="0" step="0.01" placeholder="Optional" />
+      </div>
+      <div class="field">
+        <label for="pf-stock">Inventory Stock *</label>
+        <input id="pf-stock" type="number" min="0" required value="15" />
+      </div>
+      <div class="field">
+        <label for="pf-sizes">Sizes (comma-separated) *</label>
+        <input id="pf-sizes" required value="XS, S, M, L" />
+      </div>
+      <div class="field full">
+        <label for="pf-image">Image Path *</label>
+        <input id="pf-image" required placeholder="Fashion_Product_Pack/womens_blouse.jpg" />
+      </div>
+      <div class="field full">
+        <label for="pf-colors">Colors (comma-separated, e.g. Emerald, Charcoal)</label>
+        <input id="pf-colors" value="Espresso, Ivory" />
+      </div>
+      <div class="field full">
+        <label for="pf-fabric">Fabric / Specifications</label>
+        <input id="pf-fabric" placeholder="100% Organic Cotton" />
+      </div>
+      <div class="field full">
+        <label for="pf-description">Product Description *</label>
+        <textarea id="pf-description" rows="3" required></textarea>
+      </div>
+      <div class="field full modal-actions">
+        <button type="button" class="btn btn-outline" id="cancel-product-modal">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save Product</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Toast -->
+  <div class="admin-toast" id="admin-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/catalog-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

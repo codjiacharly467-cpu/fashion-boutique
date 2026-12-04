@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="800" height="550" role="img" aria-label="Atelier Solène sunlit Parisian showroom illustration">
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F2EA"/>
+      <stop offset="55%" stop-color="#EDE6DA"/>
+      <stop offset="100%" stop-color="#E2D9CA"/>
+    </linearGradient>
+    <linearGradient id="sunShaft" x1="0.1" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="coatGrad" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#C99E72"/>
+      <stop offset="100%" stop-color="#A67B51"/>
+    </linearGradient>
+    <linearGradient id="silkGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#E5DAC9"/>
+    </linearGradient>
+    <linearGradient id="stoneGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7E0D4"/>
+      <stop offset="100%" stop-color="#D2C8B8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Limestone Wall -->
+  <rect width="800" height="550" fill="url(#wallGrad)"/>
+
+  <!-- Architectural Recessed Arch -->
+  <path d="M120,550 L120,210 A180,180 0 0,1 480,210 L480,550 Z" fill="#E6DEC9" opacity="0.55"/>
+  <path d="M145,550 L145,215 A155,155 0 0,1 455,215 L455,550 Z" fill="#F2ECE1"/>
+
+  <!-- Floor Horizon -->
+  <rect x="0" y="468" width="800" height="82" fill="#DDD4C5"/>
+  <line x1="0" y1="468" x2="800" y2="468" stroke="#CFC4B2" stroke-width="1.5"/>
+
+  <!-- Diagonal Morning Sunbeam -->
+  <polygon points="0,0 340,0 640,550 180,550" fill="url(#sunShaft)"/>
+
+  <!-- Minimalist Brushed Brass Garment Rail -->
+  <line x1="190" y1="138" x2="415" y2="138" stroke="#8C6D46" stroke-width="4" stroke-linecap="round"/>
+  <line x1="215" y1="138" x2="215" y2="468" stroke="#8C6D46" stroke-width="2.5"/>
+  <line x1="390" y1="138" x2="390" y2="468" stroke="#8C6D46" stroke-width="2.5"/>
+  <ellipse cx="215" cy="468" rx="18" ry="4" fill="#8C6D46" opacity="0.4"/>
+  <ellipse cx="390" cy="468" rx="18" ry="4" fill="#8C6D46" opacity="0.4"/>
+
+  <!-- Hanger 1 + Camel Coat -->
+  <path d="M265,138 C265,126 277,126 277,138" fill="none" stroke="#8C6D46" stroke-width="2"/>
+  <path d="M236,158 L271,142 L306,158" fill="none" stroke="#5E4934" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M234,158 L218,376 L262,382 L271,300 L280,382 L322,376 L306,158 L284,150 L271,168 L258,150 Z" fill="url(#coatGrad)" stroke="#7D5836" stroke-width="1.2"/>
+  <path d="M258,150 L271,210 L284,150" fill="none" stroke="#7D5836" stroke-width="1.4"/>
+  <line x1="271" y1="210" x2="271" y2="378" stroke="#7D5836" stroke-width="1.1"/>
+  <!-- Coat Sleeves -->
+  <path d="M234,158 L212,285 L228,288 L244,195" fill="#B5895D" stroke="#7D5836" stroke-width="1"/>
+  <path d="M306,158 L328,285 L312,288 L296,195" fill="#B5895D" stroke="#7D5836" stroke-width="1"/>
+
+  <!-- Hanger 2 + Champagne Silk Dress -->
+  <path d="M342,138 C342,126 354,126 354,138" fill="none" stroke="#8C6D46" stroke-width="2"/>
+  <path d="M322,158 L348,142 L374,158" fill="none" stroke="#8C6D46" stroke-width="2"/>
+  <path d="M332,168 Q348,184 364,168 L374,390 Q348,398 322,390 Z" fill="url(#silkGrad)" stroke="#C7BBA8" stroke-width="1.2"/>
+  <path d="M338,185 Q348,260 335,388" fill="none" stroke="#D5C8B4" stroke-width="1" opacity="0.8"/>
+  <path d="M358,188 Q350,275 362,388" fill="none" stroke="#D5C8B4" stroke-width="1" opacity="0.8"/>
+
+  <!-- Travertine Pedestal & Sculptural Leather Bag -->
+  <rect x="530" y="340" width="135" height="128" fill="url(#stoneGrad)" stroke="#C2B7A6" stroke-width="1.2"/>
+  <rect x="524" y="332" width="147" height="10" fill="#ECE6DB" stroke="#C2B7A6" stroke-width="1"/>
+  <ellipse cx="598" cy="468" rx="76" ry="6" fill="#B9AE9C" opacity="0.5"/>
+
+  <!-- Bag on Pedestal -->
+  <path d="M572,276 C572,240 624,240 624,276" fill="none" stroke="#7A4428" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="556" y="274" width="84" height="58" rx="10" fill="#9A5B3E" stroke="#6E3B23" stroke-width="1.4"/>
+  <path d="M556,286 Q598,308 640,286" fill="#8A4F34" stroke="#6E3B23" stroke-width="1.2"/>
+  <circle cx="598" cy="297" r="4.5" fill="#D4AF6A" stroke="#8C6D46" stroke-width="1"/>
+
+  <!-- Minimalist Framed Print on Right Wall -->
+  <rect x="555" y="110" width="115" height="150" fill="#FAF7F2" stroke="#C5B9A6" stroke-width="3"/>
+  <path d="M582,225 C595,180 612,150 638,142 C628,175 630,205 642,225" fill="none" stroke="#9A5B3E" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="614" cy="176" r="14" fill="#E5D5C0" opacity="0.7"/>
+
+  <!-- Subtle Ceramic Vase on Floor -->
+  <path d="M132,468 L142,418 C144,405 162,405 164,418 L174,468 Z" fill="#D8CFC0" stroke="#B7AC9A" stroke-width="1.2"/>
+  <path d="M153,408 Q165,365 182,340" fill="none" stroke="#8F8372" stroke-width="1.5"/>
+  <path d="M153,408 Q144,370 132,350" fill="none" stroke="#8F8372" stroke-width="1.4"/>
+  <ellipse cx="182" cy="340" rx="6" ry="3" transform="rotate(-35 182 340)" fill="#9E9482"/>
+  <ellipse cx="132" cy="350" rx="6" ry="3" transform="rotate(35 132 350)" fill="#9E9482"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Pleated taupe wide-leg virgin wool trousers">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#EAE3D7"/>
+    </linearGradient>
+    <linearGradient id="taupe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8D8377"/>
+      <stop offset="55%" stop-color="#766D62"/>
+      <stop offset="100%" stop-color="#5E564C"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="726" rx="145" ry="15" fill="#CFC4B3" opacity="0.55"/>
+
+  <!-- High Waistband -->
+  <path d="M214,142 L386,142 L392,182 L208,182 Z" fill="#6C6358" stroke="#474038" stroke-width="1.5"/>
+  <rect x="286" y="146" width="28" height="30" rx="2" fill="#5D554B" stroke="#474038" stroke-width="1"/>
+  <circle cx="298" cy="162" r="5" fill="#2F2923"/>
+
+  <!-- Wide-Leg Trousers -->
+  <path d="M208,182 L392,182 L416,698 L314,704 L300,320 L286,704 L184,698 Z" fill="url(#taupe)" stroke="#474038" stroke-width="1.6"/>
+
+  <!-- Double Front Pleats & Pressed Creases -->
+  <path d="M244,182 L236,700" stroke="#9C9286" stroke-width="1.8" opacity="0.8"/>
+  <path d="M262,182 L262,250" stroke="#474038" stroke-width="1.3"/>
+  <path d="M356,182 L364,700" stroke="#9C9286" stroke-width="1.8" opacity="0.8"/>
+  <path d="M338,182 L338,250" stroke="#474038" stroke-width="1.3"/>
+  <path d="M300,182 L300,320" stroke="#474038" stroke-width="1.5"/>
+</svg>

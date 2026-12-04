@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Ribbed oatmeal cashmere turtleneck sweater">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#EAE3D7"/>
+    </linearGradient>
+    <linearGradient id="oat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAE1D3"/>
+      <stop offset="60%" stop-color="#DCD0BE"/>
+      <stop offset="100%" stop-color="#C9BBA6"/>
+    </linearGradient>
+    <pattern id="rib" width="12" height="12" patternUnits="userSpaceOnUse">
+      <line x1="6" y1="0" x2="6" y2="12" stroke="#B9AA94" stroke-width="1.4" opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="645" rx="150" ry="16" fill="#CFC4B3" opacity="0.55"/>
+
+  <!-- Turtleneck Collar -->
+  <path d="M248,142 Q300,156 352,142 L362,216 Q300,234 238,216 Z" fill="url(#oat)" stroke="#A79782" stroke-width="1.5"/>
+  <path d="M248,142 Q300,156 352,142 L362,216 Q300,234 238,216 Z" fill="url(#rib)"/>
+  <path d="M240,180 Q300,196 360,180" fill="none" stroke="#A79782" stroke-width="1.2"/>
+
+  <!-- Sleeves -->
+  <path d="M188,236 L112,512 L162,526 L216,320 Z" fill="url(#oat)" stroke="#A79782" stroke-width="1.5"/>
+  <path d="M412,236 L488,512 L438,526 L384,320 Z" fill="url(#oat)" stroke="#A79782" stroke-width="1.5"/>
+
+  <!-- Sweater Torso -->
+  <path d="M238,216 L188,236 L204,585 Q300,602 396,585 L412,236 L362,216 Q300,236 238,216 Z" fill="url(#oat)" stroke="#A79782" stroke-width="1.6"/>
+  <path d="M238,216 L188,236 L204,585 Q300,602 396,585 L412,236 L362,216 Q300,236 238,216 Z" fill="url(#rib)"/>
+
+  <!-- Ribbed Hem & Cuffs -->
+  <path d="M204,548 Q300,564 396,548 L396,585 Q300,602 204,585 Z" fill="#D4C7B4" stroke="#A79782" stroke-width="1.3"/>
+  <path d="M122,478 L170,492 L162,526 L112,512 Z" fill="#D4C7B4" stroke="#A79782" stroke-width="1.3"/>
+  <path d="M478,478 L430,492 L438,526 L488,512 Z" fill="#D4C7B4" stroke="#A79782" stroke-width="1.3"/>
+
+  <!-- Raglan Seam Lines -->
+  <path d="M238,220 L212,320" stroke="#9F8E78" stroke-width="1.3"/>
+  <path d="M362,220 L388,320" stroke="#9F8E78" stroke-width="1.3"/>
+</svg>

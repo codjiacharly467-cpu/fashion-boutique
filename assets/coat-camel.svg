@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Double-breasted camel wool coat">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#EAE3D7"/>
+    </linearGradient>
+    <linearGradient id="camel" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#CFA478"/>
+      <stop offset="55%" stop-color="#BE8F61"/>
+      <stop offset="100%" stop-color="#A17449"/>
+    </linearGradient>
+    <linearGradient id="camelShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9A6D44"/>
+      <stop offset="100%" stop-color="#B88A5D"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="726" rx="145" ry="16" fill="#CFC4B3" opacity="0.55"/>
+
+  <!-- Collar Interior -->
+  <path d="M242,135 Q300,152 358,135 L348,168 Q300,180 252,168 Z" fill="#6F4C2D"/>
+
+  <!-- Sleeves -->
+  <path d="M188,168 L138,472 L182,482 L212,265 Z" fill="url(#camelShade)" stroke="#7C5634" stroke-width="1.5"/>
+  <path d="M412,168 L462,472 L418,482 L388,265 Z" fill="url(#camelShade)" stroke="#7C5634" stroke-width="1.5"/>
+
+  <!-- Coat Main Body -->
+  <path d="M188,168 L244,140 L300,248 L356,140 L412,168 L434,698 Q300,715 166,698 Z" fill="url(#camel)" stroke="#7C5634" stroke-width="1.6"/>
+
+  <!-- Notched Lapels -->
+  <path d="M244,140 L214,225 L245,235 L235,260 L300,322 L288,225 Z" fill="#D5AD82" stroke="#7C5634" stroke-width="1.4"/>
+  <path d="M356,140 L386,225 L355,235 L365,260 L300,322 L312,225 Z" fill="#D5AD82" stroke="#7C5634" stroke-width="1.4"/>
+
+  <!-- Center Front Overlap & Stitch -->
+  <line x1="300" y1="322" x2="300" y2="704" stroke="#7C5634" stroke-width="1.5"/>
+  <line x1="292" y1="322" x2="292" y2="703" stroke="#8C633E" stroke-width="0.9" stroke-dasharray="4 4"/>
+
+  <!-- Double-Breasted Horn Buttons -->
+  <g fill="#46301D" stroke="#2D1E12" stroke-width="1">
+    <circle cx="272" cy="340" r="8"/>
+    <circle cx="328" cy="340" r="8"/>
+    <circle cx="272" cy="405" r="8"/>
+    <circle cx="328" cy="405" r="8"/>
+    <circle cx="272" cy="470" r="8"/>
+    <circle cx="328" cy="470" r="8"/>
+  </g>
+
+  <!-- Waist Belt & Buckle -->
+  <rect x="200" y="378" width="200" height="22" rx="3" fill="#B58558" stroke="#7C5634" stroke-width="1.4"/>
+  <rect x="285" y="375" width="30" height="28" rx="3" fill="none" stroke="#46301D" stroke-width="3"/>
+
+  <!-- Welt Pockets -->
+  <path d="M208,472 L248,480" stroke="#7C5634" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M392,472 L352,480" stroke="#7C5634" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
